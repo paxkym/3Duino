@@ -1,0 +1,5 @@
+#!/bin/bash
+
+cd "/Users/cosikym/Desktop/Developer/Project 3DS/Forward processor/Program/threeduino"
+mvn package
+java -cp /Users/cosikym/Desktop/Developer/Project\ 3DS/Forward\ processor/Program/threeduino/target/threeduino-1.0-SNAPSHOT.jar com.kymissis.threeduino.threeduino

@@ -1,0 +1,11 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ThreeDuino",
+            "request": "launch",
+            "mainClass": "com.kymissis.threeduino.ThreeDuino",
+            "projectName": "com.kymissis.threeduino-threeduino"
+        }
+    ]
+}

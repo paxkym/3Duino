@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Firmware: build",
+      "type": "shell",
+      "command": "bash tools/dev.sh firmware-build",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Firmware: upload",
+      "type": "shell",
+      "command": "bash tools/dev.sh firmware-upload",
+      "problemMatcher": []
+    },
+    {
+      "label": "Firmware: upload and monitor",
+      "type": "shell",
+      "command": "bash tools/dev.sh firmware-upload-monitor 30",
+      "problemMatcher": []
+    },
+    {
+      "label": "Firmware: monitor",
+      "type": "shell",
+      "command": "bash tools/dev.sh firmware-monitor",
+      "problemMatcher": [],
+      "isBackground": true
+    },
+    {
+      "label": "Java: build/test",
+      "type": "shell",
+      "command": "bash tools/dev.sh java-build",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Java: run",
+      "type": "shell",
+      "command": "bash tools/dev.sh java-run",
+      "problemMatcher": []
+    }
+  ]
+}

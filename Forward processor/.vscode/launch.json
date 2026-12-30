@@ -2,6 +2,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "CartridgeCRC",
+            "request": "launch",
+            "mainClass": "CartridgeCRC",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "CartridgeCli",
+            "request": "launch",
+            "mainClass": "com.kymissis.threeduino.CartridgeCli",
+            "projectName": "com.kymissis.threeduino-threeduino"
+        },
+        {
+            "type": "java",
+            "name": "CartridgeDownloaderApp",
+            "request": "launch",
+            "mainClass": "com.kymissis.threeduino.CartridgeDownloaderApp",
+            "projectName": "com.kymissis.threeduino-threeduino"
+        },
+        {
+            "type": "java",
             "name": "ThreeDuino",
             "request": "launch",
             "mainClass": "com.kymissis.threeduino.ThreeDuino",

@@ -3,8 +3,14 @@
 /Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/Byte16.java
 /Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/Byte8.java
 /Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/CCM.java
+/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/CartridgeCli.java
+/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/CartridgeDownloaderApp.java
+/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/CartridgeSerial.java
+/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/GamecardCrc32.java
 /Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/KeyCalculator.java
 /Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/Longify.java
+/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/RomHandshake.java
+/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/SerialMonitor.java
 /Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/ThreeDSCipher.java
 /Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/ThreeDuino.java
 /Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/Program/threeduino/src/main/java/com/kymissis/threeduino/TitleKeyExtractor.java

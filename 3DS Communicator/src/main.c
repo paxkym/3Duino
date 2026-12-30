@@ -8,7 +8,7 @@
  *   D4  PD2  RST        D8  PA2  DATA2     D12 PC7  DATA6
  *   D5  PC2  ECS        D9  PC4  DATA3     D13 PC5  DATA7
  *
- * Serial output: UART3 (PD5 TX / PD6 RX) -> ST-LINK virtual COM port, 250000 baud.
+ * Serial output: UART3 (PD5 TX / PD6 RX) -> ST-LINK virtual COM port, 1000000 baud.
  */
 
 #include <stddef.h>
@@ -20,6 +20,8 @@
 #ifndef STARTUP_DELAY_MS
 #define STARTUP_DELAY_MS 3000
 #endif
+#define MASTER_DELAY_US 1
+
 
 /* -------------------- Pin assignments -------------------- */
 
@@ -88,12 +90,18 @@ static const uint8_t refreshComm[16] = {
 };
 
 static const uint8_t readROMComm1[16] = {
+  /* BF address 0x0000 */
   0xc2, 0x90, 0x33, 0x3a, 0xfc, 0x25, 0x92, 0x12, 0xe6, 0xa9, 0x08, 0x66, 0x49, 0x9b, 0x52, 0x98
 };
 
-// static const uint8_t readROMComm2[16] = {
-//   0xf6, 0xab, 0x00, 0x84, 0x90, 0xcf, 0xf8, 0xe8, 0x3c, 0x93, 0x06, 0x96, 0xfd, 0x83, 0xca, 0x57
-// };
+static const uint8_t readROMComm2[16] = {
+  /* BF 00 00 00 00 40 00 00 00 00 00 00 00 00 00 00 00 */
+  0x31, 0x04, 0xa6, 0xea, 0xa6, 0xc5, 0x43, 0xa5, 0x5b, 0xb7, 0x4c, 0x72, 0x5f, 0xf9, 0xcd, 0x6d
+};
+
+static const uint8_t readROMRefreshComm[16] = {
+  0x3f, 0xb5, 0x74, 0x99, 0x09, 0x7f, 0xd7, 0xd1, 0x08, 0xd9, 0x7b, 0xfe, 0x39, 0x9b, 0x96, 0x03
+};
 // static const uint8_t readROMComm3[16] = {
 //   0xc2, 0x90, 0x33, 0x3a, 0xfc, 0x25, 0x92, 0x12, 
 //   0xe6, 0xa9, 0x08, 0x66, 0x49, 0x9b, 0x52, 0x98
@@ -263,12 +271,13 @@ static uint8_t parseCommand(
   return 1;
 }
 
-static void transferCommand(
+static uint8_t transferCommand(
   const uint8_t *command,
   uint8_t commandLength,
   uint16_t responseLength,
   uint8_t *captureBuffer,
-  uint16_t captureLength);
+  uint16_t captureLength,
+  uint8_t binaryOutput);
 
 static void interactiveSerialLoop(void) {
   char line[96];
@@ -280,6 +289,9 @@ static void interactiveSerialLoop(void) {
   uint8_t commandLength;
   uint8_t response[512];
   uint16_t responseLength;
+  uint8_t commandSucceeded;
+  uint8_t binaryOutput;
+  uint8_t responseTextIndex;
 
   serialPrintln("Serial command format: HEXCOMMAND,RESPONSE_BYTES");
 
@@ -290,25 +302,58 @@ static void interactiveSerialLoop(void) {
 
     if (c == '\r' || c == '\n') {
       if (lineLength > 0) {
-        for (i = 0; i < lineLength; i++) {
-          if (line[i] == ',') {
-            commaIndex = i;
-            break;
-          }
-        }
+        if (lineLength == 5 &&
+            line[0] == 'R' && line[1] == 'E' &&
+            line[2] == 'S' && line[3] == 'E' && line[4] == 'T') {
+          pinLow(&PIN_RST);
+          delayMicroseconds(100);
+          pinHigh(&PIN_RST);
+          delayMicroseconds(100);
 
-        if (commaIndex == 0xFF || commaIndex == 0 ||
-            commaIndex + 1 == lineLength ||
-            !parseCommand(line, commaIndex, command, &commandLength)) {
-          serialPrintln("Invalid format");
+          transferCommand(resetComm, 8, 8192, NULL, 0, 0);
+          transferCommand(identComm, 8, 0, NULL, 0, 0);
+          transferCommand(id1Comm, 8, 4, NULL, 0, 0);
+          transferCommand(id1Comm, 8, 4, NULL, 0, 0);
+          transferCommand(id2Comm, 8, 4, NULL, 0, 0);
+          transferCommand(switchComm, 8, 0, NULL, 0, 0);
+          transferCommand(headerComm, 16, 512, response, sizeof(response), 0);
         } else {
-          responseLength = parseNumber(&line[commaIndex + 1],
-                                       (uint8_t)(lineLength - commaIndex - 1));
-          if (responseLength == 0xFFFF || responseLength > sizeof(response)) {
-            serialPrintln("Invalid response length");
+          for (i = 0; i < lineLength; i++) {
+            if (line[i] == ',') {
+              commaIndex = i;
+              break;
+            }
+          }
+
+          if (commaIndex == 0xFF || commaIndex == 0 ||
+              commaIndex + 1 == lineLength) {
+            serialPrint("Invalid format len=");
+            serialPrintDec(lineLength);
+            serialPrintln("");
+          } else if (!parseCommand(line, commaIndex, command, &commandLength)) {
+            serialPrint("Invalid format len=");
+            serialPrintDec(lineLength);
+            serialPrintln("");
           } else {
-            transferCommand(command, commandLength, responseLength,
-                            response, sizeof(response));
+            responseTextIndex = (uint8_t)(commaIndex + 1);
+            binaryOutput = 0;
+            if (line[responseTextIndex] == 'B') {
+              binaryOutput = 1;
+              responseTextIndex++;
+            }
+            responseLength = parseNumber(&line[responseTextIndex],
+                                         (uint8_t)(lineLength - responseTextIndex));
+            if (responseLength == 0xFFFF || responseLength > sizeof(response)) {
+              serialPrintln("Invalid response length");
+            } else if (binaryOutput && responseLength != 512) {
+              serialPrintln("Binary responses require 512 bytes");
+            } else {
+              commandSucceeded = transferCommand(command, commandLength, responseLength,
+                                                 response, sizeof(response), binaryOutput);
+              if (commandSucceeded && responseLength == 0) {
+                serialPrintln("@COMMAND_DONE");
+              }
+            }
           }
         }
       }
@@ -318,6 +363,7 @@ static void interactiveSerialLoop(void) {
     } else if (c == ',' || ((c >= '0' && c <= '9') ||
                             (c >= 'a' && c <= 'f') ||
                             (c >= 'A' && c <= 'F') ||
+                            c == 'R' || c == 'E' || c == 'S' || c == 'T' ||
                             c == 'x' || c == 'X')) {
       if (lineLength < sizeof(line)) {
         line[lineLength++] = (char)c;
@@ -356,9 +402,9 @@ static void sendByte(uint8_t value) {
       pinLow(&DATA_PINS[bit]);
     }
   }
-  delayMicroseconds(10);
+  delayMicroseconds(MASTER_DELAY_US);
   pinHigh(&PIN_CLK);
-  delayMicroseconds(10);
+  delayMicroseconds(MASTER_DELAY_US);
 }
 
 /* -------------------- Byte reception -------------------- */
@@ -366,10 +412,9 @@ static void sendByte(uint8_t value) {
 static uint8_t receiveByte(void) {
   uint8_t bit;
   uint8_t value = 0;
-
   pinLow(&PIN_CLK);
-  delayMicroseconds(10);
 
+  delayMicroseconds(MASTER_DELAY_US);
   for (bit = 0; bit < 8; bit++) {
     if (GPIO_ReadInputPin(DATA_PINS[bit].port, DATA_PINS[bit].pin) != RESET) {
       value |= (uint8_t)(1 << bit);
@@ -377,22 +422,25 @@ static uint8_t receiveByte(void) {
   }
 
   pinHigh(&PIN_CLK);
-  delayMicroseconds(10);
+  delayMicroseconds(MASTER_DELAY_US);
 
   return value;
 }
 
 /* -------------------- Command transfer -------------------- */
 
-static void transferCommand(
+static uint8_t transferCommand(
   const uint8_t *command,
   uint8_t commandLength,
   uint16_t responseLength,
   uint8_t *captureBuffer,
-  uint16_t captureLength)
+  uint16_t captureLength,
+  uint8_t binaryOutput)
 {
   uint16_t i;
   uint8_t value;
+  uint8_t crc[4] = { 0, 0, 0, 0 };
+  uint8_t emitBlockMarkers = 0;
   uint16_t printLength;
 
   setBusOutput();
@@ -418,14 +466,21 @@ static void transferCommand(
     if (statusAttempts == 0) {
       serialPrintln("CTRCARD ready timeout");
       pinHigh(&PIN_RCS);
-      return;
+      return 0;
     }
     
   }
 
   /* Receive response, if requested. */
   if (responseLength > 0) {
-    setBusInput();
+    if (commandLength != 16) {
+      setBusInput();
+    }
+    emitBlockMarkers = captureBuffer != NULL &&
+                       captureLength >= responseLength;
+    if (emitBlockMarkers && !binaryOutput) {
+      serialPrint("@BLOCK_BEGIN\r\n");
+    }
     for (i = 0; i < responseLength; i++) {
       value = receiveByte();
 
@@ -436,13 +491,33 @@ static void transferCommand(
 
     /* 512-byte CTRCARD data blocks are followed by a 4-byte CRC. */
     if (commandLength == 16 && responseLength == 512) {
+      if (!binaryOutput) {
+        serialPrint("@CRC_BEGIN ");
+      }
       for (i = 0; i < 4; i++) {
-        receiveByte();
+        value = receiveByte();
+        crc[i] = value;
+        if (!binaryOutput) {
+          printHex(value);
+          serialWrite(' ');
+        }
+      }
+      if (!binaryOutput) {
+        serialPrint("@CRC_END\r\n");
       }
     }
 
     /* Print only after the complete transfer. */
-    if (captureBuffer != NULL) {
+    if (captureBuffer != NULL && binaryOutput && responseLength == 512) {
+      serialPrint("@BIN_BEGIN\r\n");
+      for (i = 0; i < 512; i++) {
+        serialWrite(captureBuffer[i]);
+      }
+      for (i = 0; i < 4; i++) {
+        serialWrite(crc[i]);
+      }
+      serialPrint("@BIN_END\r\n");
+    } else if (captureBuffer != NULL) {
       printLength = (responseLength < captureLength) ? responseLength : captureLength;
 
       for (i = 0; i < printLength; i++) {
@@ -459,6 +534,10 @@ static void transferCommand(
   }
 
   pinHigh(&PIN_RCS);
+  if (emitBlockMarkers && !binaryOutput) {
+    serialPrint("@BLOCK_END\r\n");
+  }
+  return 1;
 }
 
 /* -------------------- Main -------------------- */
@@ -468,7 +547,7 @@ void main(void) {
   CLK_HSIPrescalerConfig(CLK_PRESCALER_HSIDIV1);
 
   timerInit();
-  serialBegin(250000);
+  serialBegin(1000000);
 
   /* Control pins: push-pull outputs with their initial levels. */
   GPIO_Init(PIN_RCS.port, PIN_RCS.pin, GPIO_MODE_OUT_PP_HIGH_FAST);
@@ -485,43 +564,44 @@ void main(void) {
 
   serialPrintln("Reset:");
 
-  transferCommand(resetComm, 8, 0x2000, NULL, 0);
+  transferCommand(resetComm, 8, 0x2000, NULL, 0, 0);
 
   serialPrintln("\r\n3DS identification:");
-  transferCommand(identComm, 8, 0, NULL, 0);
+  transferCommand(identComm, 8, 0, NULL, 0, 0);
 
   serialPrintln("\r\nID1:");
-  transferCommand(id1Comm, 8, 4, id1Response, sizeof(id1Response));
+  transferCommand(id1Comm, 8, 4, id1Response, sizeof(id1Response), 0);
 
   serialPrintln("\r\nID2:");
-  transferCommand(id2Comm, 8, 4, id2Response, sizeof(id2Response));
+  transferCommand(id2Comm, 8, 4, id2Response, sizeof(id2Response), 0);
 
   serialPrintln("\r\nSwitching to 16-byte mode:");
-  transferCommand(switchComm, 8, 0, NULL, 0);
+  transferCommand(switchComm, 8, 0, NULL, 0, 0);
 
   serialPrintln("\r\nInitial data:");
-  transferCommand(headerComm, 16, 512, initialData, sizeof(initialData));
+  transferCommand(headerComm, 16, 512, initialData, sizeof(initialData), 0);
 
   serialPrintln("\r\nEncrypted rekey:");
-  transferCommand(encRekeyComm, 16, 0, NULL, 0);
+  transferCommand(encRekeyComm, 16, 0, NULL, 0, 0);
 
   serialPrintln("\r\nEncrypted ID1:");
   transferCommand(encId1Comm, 16, 4, encryptedId1Response,
-                  sizeof(encryptedId1Response));
+                  sizeof(encryptedId1Response), 0);
 
   serialPrintln("\r\nEncrypted ID2:");
   transferCommand(encId2Comm, 16, 4, encryptedId2Response,
-                  sizeof(encryptedId2Response));
+                  sizeof(encryptedId2Response), 0);
 
   serialPrintln("\r\nRefresh:");
-  transferCommand(refreshComm, 16, 0, NULL, 0);
+  transferCommand(refreshComm, 16, 0, NULL, 0, 0);
 
   serialPrintln("\r\nLine:");
-  transferCommand(readROMComm1, 16, 512, readROM, sizeof(readROM));
+  transferCommand(readROMComm1, 16, 512, readROM, sizeof(readROM), 0);
   
-  // serialPrintln("\r\nLine:");
-  // transferCommand(readROMComm2, 16, 512, readROM2, sizeof(readROM2));
-  // // transferCommand(readROMComm3, 16, 512, readROM, sizeof(readROM));
+  serialPrintln("\r\nLine:");
+  transferCommand(readROMRefreshComm, 16, 0, NULL, 0, 0);
+  transferCommand(readROMComm2, 16, 512, readROM2, sizeof(readROM2), 0);
+  // transferCommand(readROMComm3, 16, 512, readROM, sizeof(readROM), 0);
 
 
   serialPrintln("\r\nDone.");

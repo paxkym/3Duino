@@ -10,18 +10,32 @@
   <properties>
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <threeduino.mainClass>com.kymissis.threeduino.CartridgeCli</threeduino.mainClass>
   </properties>
+  <profiles>
+    <profile>
+      <id>gui</id>
+      <properties>
+        <threeduino.mainClass>com.kymissis.threeduino.CartridgeDownloaderApp</threeduino.mainClass>
+      </properties>
+    </profile>
+  </profiles>
   <dependencies>
     <dependency>
       <groupId>junit</groupId>
       <artifactId>junit</artifactId>
-      <version>3.8.1</version>
+      <version>4.13.2</version>
       <scope>test</scope>
     </dependency>
 	<dependency>
 	    <groupId>org.bouncycastle</groupId>
 	    <artifactId>bcprov-jdk18on</artifactId>
 	    <version>1.85.2</version>
+	</dependency>
+	<dependency>
+	    <groupId>com.fazecast</groupId>
+	    <artifactId>jSerialComm</artifactId>
+	    <version>2.11.0</version>
 	</dependency>
   </dependencies>
   <build>
@@ -36,7 +50,7 @@
         <artifactId>exec-maven-plugin</artifactId>
         <version>3.6.2</version>
         <configuration>
-          <mainClass>com.kymissis.threeduino.ThreeDuino</mainClass>
+          <mainClass>${threeduino.mainClass}</mainClass>
         </configuration>
       </plugin>
     </plugins>

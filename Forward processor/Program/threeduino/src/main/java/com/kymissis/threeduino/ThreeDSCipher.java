@@ -97,6 +97,34 @@ public class ThreeDSCipher {
 
 		return output;
 	}
+
+	public byte[] decryptRomBlockAndVerify(byte[] encryptedData, byte[] encryptedCrc) {
+		if (encryptedData.length != 512 || encryptedCrc.length != 4) {
+			throw new IllegalArgumentException("A gamecard ROM block is 512 bytes plus a 4-byte CRC");
+		}
+
+		byte[] encryptedDataAndCrc = new byte[516];
+		System.arraycopy(encryptedData, 0, encryptedDataAndCrc, 0, 512);
+		System.arraycopy(encryptedCrc, 0, encryptedDataAndCrc, 512, 4);
+		// Decrypt together so the CRC uses the response stream immediately after the payload.
+		byte[] decryptedDataAndCrc = decryptData(encryptedDataAndCrc);
+		byte[] data = Arrays.copyOf(decryptedDataAndCrc, 512);
+		byte[] crc = Arrays.copyOfRange(decryptedDataAndCrc, 512, 516);
+		if (GamecardCrc32.isZeroTrailer(encryptedCrc)) {
+			System.err.println(
+					"Warning: raw gamecard CRC trailer is 00000000; accepting this block without CRC verification.");
+			return data;
+		}
+		try {
+			GamecardCrc32.verify(data, crc);
+		} catch (IllegalStateException ex) {
+			throw new IllegalStateException(
+					ex.getMessage() + "; raw trailer "
+							+ java.util.HexFormat.of().formatHex(encryptedCrc),
+					ex);
+		}
+		return data;
+	}
 	
 	/**
 	 * Encrypts command return data. Works the same way as decryptData
@@ -153,7 +181,6 @@ public class ThreeDSCipher {
 		for (int i = 0; i < 256; i++) {
 			rc4Cipher.encrypt(b);
 		}
-
 		return output;
 	}
 

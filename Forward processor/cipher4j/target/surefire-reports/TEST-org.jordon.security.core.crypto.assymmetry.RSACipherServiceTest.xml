@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.jordon.security.core.crypto.assymmetry.RSACipherServiceTest" time="0.077" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/test-classes:/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/classes:/Users/paxonkymissis/.m2/repository/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar:/Users/paxonkymissis/.m2/repository/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar:/Users/paxonkymissis/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/paxonkymissis/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/surefire/surefirebooter-20261226182536361_3.jar /Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/surefire 2026-12-26T18-25-36_131-jvmRun1 surefire-20261226182536361_1tmp surefire_0-20261226182536361_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/test-classes:/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/classes:/Users/paxonkymissis/.m2/repository/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar:/Users/paxonkymissis/.m2/repository/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar:/Users/paxonkymissis/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/paxonkymissis/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/paxonkymissis"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j"/>
+    <property name="java.vm.compressedOopsMode" value="Non-zero disjoint base"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/surefire/surefirebooter-20261226182536361_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="25.0.5.1+2-LTS"/>
+    <property name="user.name" value="paxonkymissis"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="27.3.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.5.1+2"/>
+    <property name="localRepository" value="/Users/paxonkymissis/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/p1/q693qpbn6bx_khygwjr8xjyc0000gn/T/"/>
+    <property name="java.version" value="25.0.5.1"/>
+    <property name="user.dir" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/paxonkymissis/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.5.1+2-LTS"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="test" classname="org.jordon.security.core.crypto.assymmetry.RSACipherServiceTest" time="0.077">
+    <system-out><![CDATA[public  = 65537
+private = 44305078768113087943119127751573104219645739522235594481340659304287087778454159307244538968889070820370940033496053544608646319012385111863132431873031063386785370707631675350568896346155780272471073103950419067784388167016593821876637842946984376859108854400179347573670368177935189795617284761287309787433
+modulus = 115732868875835124737063983237867054535570283035145049843502044275382154399798726075925120586874049757050910637141012441827767300773832479420228394422369857151644017670134813350420539489814400498316061790930175716130165968402684042147531207399868968574473194367158791749730580047820957659267529035383436357943
+message   = 27346711479891845085451499800495916965192470025178445619959953047473025003213099556800316207877754563435371130524447156763631484228623033100916089487701994183979278583690366926515717030038670496565115795258980597143375909396143518109344180864637729971966440522711310184148523938659231231420574171872216254127
+encrypted = 82554816533534127820854956744389955142676752182737756677012273673720053333377139573761097391647928736837702385925501510825806500642573164428193995666684657095180788278161450790090269430376579107574728267520140096337244536693232261146544945910726877863838560501915409370407854490550303354676194373288669987307
+decrypted = 27346711479891845085451499800495916965192470025178445619959953047473025003213099556800316207877754563435371130524447156763631484228623033100916089487701994183979278583690366926515717030038670496565115795258980597143375909396143518109344180864637729971966440522711310184148523938659231231420574171872216254127
+]]></system-out>
+  </testcase>
+</testsuite>

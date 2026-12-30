@@ -1,0 +1,2967 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.jordon.security.core.DESCipherServiceTest" time="0.071" tests="4" errors="1" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/test-classes:/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/classes:/Users/paxonkymissis/.m2/repository/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar:/Users/paxonkymissis/.m2/repository/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar:/Users/paxonkymissis/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/paxonkymissis/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/surefire/surefirebooter-20261226182536361_3.jar /Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/surefire 2026-12-26T18-25-36_131-jvmRun1 surefire-20261226182536361_1tmp surefire_0-20261226182536361_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/test-classes:/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/classes:/Users/paxonkymissis/.m2/repository/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar:/Users/paxonkymissis/.m2/repository/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar:/Users/paxonkymissis/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/paxonkymissis/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/paxonkymissis"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j"/>
+    <property name="java.vm.compressedOopsMode" value="Non-zero disjoint base"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/surefire/surefirebooter-20261226182536361_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="25.0.5.1+2-LTS"/>
+    <property name="user.name" value="paxonkymissis"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="27.3.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.5.1+2"/>
+    <property name="localRepository" value="/Users/paxonkymissis/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/p1/q693qpbn6bx_khygwjr8xjyc0000gn/T/"/>
+    <property name="java.version" value="25.0.5.1"/>
+    <property name="user.dir" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/paxonkymissis/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.5.1+2-LTS"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="testEncryptFile" classname="org.jordon.security.core.DESCipherServiceTest" time="0.0">
+    <error message="Cannot read the array length because &quot;&lt;local2&gt;&quot; is null" type="java.lang.NullPointerException"><![CDATA[java.lang.NullPointerException: Cannot read the array length because "<local2>" is null
+	at org.jordon.security.util.ArrayUtil.bytesToChars(ArrayUtil.java:93)
+	at org.jordon.security.core.crypto.symmetry.DESCipherService.encryptFile(DESCipherService.java:110)
+	at org.jordon.security.core.DESCipherServiceTest.testEncryptFile(DESCipherServiceTest.java:47)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></error>
+    <system-err><![CDATA[java.io.FileNotFoundException: E:\linfeng\themes\hugo-theme-casper\layouts\partials\twitter_card.html (No such file or directory)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at org.jordon.security.util.ArrayUtil.getBytes(ArrayUtil.java:243)
+	at org.jordon.security.core.crypto.symmetry.DESCipherService.encryptFile(DESCipherService.java:110)
+	at org.jordon.security.core.DESCipherServiceTest.testEncryptFile(DESCipherServiceTest.java:47)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></system-err>
+  </testcase>
+  <testcase name="testDESDifferential" classname="org.jordon.security.core.DESCipherServiceTest" time="0.001">
+    <system-out><![CDATA[输入差分：000001
+
+输入对
+(000000,000001) (000001,000000) (000010,000011) (000011,000010) (000100,000101) (000101,000100) (000110,000111) (000111,000110)
+(001000,001001) (001001,001000) (001010,001011) (001011,001010) (001100,001101) (001101,001100) (001110,001111) (001111,001110)
+(010000,010001) (010001,010000) (010010,010011) (010011,010010) (010100,010101) (010101,010100) (010110,010111) (010111,010110)
+(011000,011001) (011001,011000) (011010,011011) (011011,011010) (011100,011101) (011101,011100) (011110,011111) (011111,011110)
+(100000,100001) (100001,100000) (100010,100011) (100011,100010) (100100,100101) (100101,100100) (100110,100111) (100111,100110)
+(101000,101001) (101001,101000) (101010,101011) (101011,101010) (101100,101101) (101101,101100) (101110,101111) (101111,101110)
+(110000,110001) (110001,110000) (110010,110011) (110011,110010) (110100,110101) (110101,110100) (110110,110111) (110111,110110)
+(111000,111001) (111001,111000) (111010,111011) (111011,111010) (111100,111101) (111101,111100) (111110,111111) (111111,111110)
+
+输出差分
+1110 1110 1011 1011 1010 1010 0101 0101
+1100 1100 1101 1101 0110 0110 1001 1001
+1001 1001 1100 1100 1010 1010 0111 0111
+1100 1100 1100 1100 0011 0011 1111 1111
+1011 1011 1101 1101 0110 0110 1010 1010
+1001 1001 1111 1111 0011 0011 1100 1100
+1010 1010 0111 0111 1010 1010 1001 1001
+1001 1001 1010 1010 0011 0011 1101 1101
+
+差分输出分布
+0000                                                                                                
+0001                                                                                                
+0010                                                                                                
+0011                          0011 0011 0011 0011 0011 0011                                         
+0100                                                                                                
+0101                          0101 0101                                                             
+0110                          0110 0110 0110 0110                                                   
+0111                          0111 0111 0111 0111                                                   
+1000                                                                                                
+1001                          1001 1001 1001 1001 1001 1001 1001 1001 1001 1001                     
+1010                          1010 1010 1010 1010 1010 1010 1010 1010 1010 1010 1010 1010           
+1011                          1011 1011 1011 1011                                                   
+1100                          1100 1100 1100 1100 1100 1100 1100 1100 1100 1100                     
+1101                          1101 1101 1101 1101 1101 1101                                         
+1110                          1110 1110                                                             
+1111                          1111 1111 1111 1111                                                   
+]]></system-out>
+  </testcase>
+  <testcase name="testPadPlaintext" classname="org.jordon.security.core.DESCipherServiceTest" time="0.0"/>
+  <testcase name="testDESStatistics" classname="org.jordon.security.core.DESCipherServiceTest" time="0.07">
+    <system-out><![CDATA[64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+64
+第1次测试
+密钥改变位数                   密文改变位数                        
+1                             26.0                          
+2                             32.0                          
+3                             29.0                          
+4                             31.0                          
+5                             36.0                          
+6                             29.0                          
+7                             36.0                          
+8                             36.0                          
+9                             23.0                          
+10                            34.0                          
+11                            28.0                          
+12                            36.0                          
+13                            33.0                          
+14                            30.0                          
+15                            38.0                          
+16                            38.0                          
+17                            37.0                          
+18                            33.0                          
+19                            34.0                          
+20                            37.0                          
+21                            31.0                          
+22                            30.0                          
+23                            28.0                          
+24                            28.0                          
+25                            37.0                          
+26                            33.0                          
+27                            28.0                          
+28                            30.0                          
+29                            29.0                          
+30                            32.0                          
+31                            40.0                          
+32                            40.0                          
+33                            28.0                          
+34                            39.0                          
+35                            31.0                          
+36                            31.0                          
+37                            34.0                          
+38                            30.0                          
+39                            31.0                          
+40                            31.0                          
+41                            30.0                          
+42                            35.0                          
+43                            30.0                          
+44                            32.0                          
+45                            35.0                          
+46                            36.0                          
+47                            36.0                          
+48                            36.0                          
+49                            33.0                          
+50                            30.0                          
+51                            32.0                          
+52                            32.0                          
+53                            28.0                          
+54                            39.0                          
+55                            29.0                          
+56                            29.0                          
+57                            31.0                          
+58                            32.0                          
+59                            28.0                          
+60                            25.0                          
+61                            27.0                          
+62                            28.0                          
+63                            42.0                          
+64                            42.0                          
+均值：32.40625
+
+第2次测试
+密钥改变位数                   密文改变位数                        
+1                             29.0                          
+2                             30.0                          
+3                             29.0                          
+4                             31.0                          
+5                             36.0                          
+6                             32.0                          
+7                             34.0                          
+8                             34.0                          
+9                             30.0                          
+10                            28.0                          
+11                            38.0                          
+12                            35.0                          
+13                            27.0                          
+14                            38.0                          
+15                            34.0                          
+16                            34.0                          
+17                            26.0                          
+18                            27.0                          
+19                            26.0                          
+20                            43.0                          
+21                            32.0                          
+22                            35.0                          
+23                            33.0                          
+24                            33.0                          
+25                            25.0                          
+26                            35.0                          
+27                            31.0                          
+28                            40.0                          
+29                            32.0                          
+30                            32.0                          
+31                            30.0                          
+32                            30.0                          
+33                            33.0                          
+34                            32.0                          
+35                            30.0                          
+36                            35.0                          
+37                            31.0                          
+38                            27.0                          
+39                            30.0                          
+40                            30.0                          
+41                            41.0                          
+42                            24.0                          
+43                            31.0                          
+44                            38.0                          
+45                            33.0                          
+46                            36.0                          
+47                            34.0                          
+48                            34.0                          
+49                            24.0                          
+50                            32.0                          
+51                            28.0                          
+52                            38.0                          
+53                            28.0                          
+54                            36.0                          
+55                            37.0                          
+56                            37.0                          
+57                            30.0                          
+58                            35.0                          
+59                            28.0                          
+60                            31.0                          
+61                            35.0                          
+62                            29.0                          
+63                            34.0                          
+64                            34.0                          
+均值：32.25
+
+第3次测试
+密钥改变位数                   密文改变位数                        
+1                             26.0                          
+2                             37.0                          
+3                             31.0                          
+4                             28.0                          
+5                             32.0                          
+6                             32.0                          
+7                             26.0                          
+8                             26.0                          
+9                             33.0                          
+10                            31.0                          
+11                            27.0                          
+12                            36.0                          
+13                            23.0                          
+14                            37.0                          
+15                            28.0                          
+16                            28.0                          
+17                            30.0                          
+18                            35.0                          
+19                            31.0                          
+20                            31.0                          
+21                            32.0                          
+22                            35.0                          
+23                            30.0                          
+24                            30.0                          
+25                            33.0                          
+26                            35.0                          
+27                            34.0                          
+28                            37.0                          
+29                            26.0                          
+30                            30.0                          
+31                            32.0                          
+32                            32.0                          
+33                            32.0                          
+34                            32.0                          
+35                            35.0                          
+36                            33.0                          
+37                            32.0                          
+38                            37.0                          
+39                            41.0                          
+40                            41.0                          
+41                            34.0                          
+42                            37.0                          
+43                            33.0                          
+44                            27.0                          
+45                            28.0                          
+46                            33.0                          
+47                            33.0                          
+48                            33.0                          
+49                            35.0                          
+50                            32.0                          
+51                            33.0                          
+52                            36.0                          
+53                            28.0                          
+54                            32.0                          
+55                            34.0                          
+56                            34.0                          
+57                            29.0                          
+58                            31.0                          
+59                            32.0                          
+60                            29.0                          
+61                            23.0                          
+62                            26.0                          
+63                            28.0                          
+64                            28.0                          
+均值：31.640625
+
+第4次测试
+密钥改变位数                   密文改变位数                        
+1                             33.0                          
+2                             36.0                          
+3                             38.0                          
+4                             29.0                          
+5                             34.0                          
+6                             32.0                          
+7                             38.0                          
+8                             38.0                          
+9                             35.0                          
+10                            36.0                          
+11                            28.0                          
+12                            33.0                          
+13                            34.0                          
+14                            34.0                          
+15                            33.0                          
+16                            33.0                          
+17                            43.0                          
+18                            28.0                          
+19                            35.0                          
+20                            38.0                          
+21                            30.0                          
+22                            32.0                          
+23                            30.0                          
+24                            30.0                          
+25                            36.0                          
+26                            38.0                          
+27                            38.0                          
+28                            33.0                          
+29                            39.0                          
+30                            29.0                          
+31                            28.0                          
+32                            28.0                          
+33                            32.0                          
+34                            36.0                          
+35                            34.0                          
+36                            34.0                          
+37                            36.0                          
+38                            27.0                          
+39                            30.0                          
+40                            30.0                          
+41                            28.0                          
+42                            32.0                          
+43                            23.0                          
+44                            35.0                          
+45                            29.0                          
+46                            29.0                          
+47                            31.0                          
+48                            31.0                          
+49                            38.0                          
+50                            32.0                          
+51                            33.0                          
+52                            30.0                          
+53                            29.0                          
+54                            33.0                          
+55                            37.0                          
+56                            37.0                          
+57                            29.0                          
+58                            32.0                          
+59                            27.0                          
+60                            35.0                          
+61                            27.0                          
+62                            35.0                          
+63                            31.0                          
+64                            31.0                          
+均值：32.6875
+
+第5次测试
+密钥改变位数                   密文改变位数                        
+1                             24.0                          
+2                             34.0                          
+3                             28.0                          
+4                             37.0                          
+5                             28.0                          
+6                             33.0                          
+7                             30.0                          
+8                             30.0                          
+9                             29.0                          
+10                            28.0                          
+11                            30.0                          
+12                            26.0                          
+13                            35.0                          
+14                            43.0                          
+15                            28.0                          
+16                            28.0                          
+17                            33.0                          
+18                            32.0                          
+19                            31.0                          
+20                            36.0                          
+21                            33.0                          
+22                            28.0                          
+23                            31.0                          
+24                            31.0                          
+25                            25.0                          
+26                            32.0                          
+27                            29.0                          
+28                            32.0                          
+29                            39.0                          
+30                            33.0                          
+31                            30.0                          
+32                            30.0                          
+33                            33.0                          
+34                            31.0                          
+35                            30.0                          
+36                            35.0                          
+37                            31.0                          
+38                            38.0                          
+39                            30.0                          
+40                            30.0                          
+41                            34.0                          
+42                            40.0                          
+43                            38.0                          
+44                            38.0                          
+45                            34.0                          
+46                            27.0                          
+47                            33.0                          
+48                            33.0                          
+49                            35.0                          
+50                            36.0                          
+51                            28.0                          
+52                            34.0                          
+53                            38.0                          
+54                            34.0                          
+55                            30.0                          
+56                            30.0                          
+57                            33.0                          
+58                            27.0                          
+59                            39.0                          
+60                            35.0                          
+61                            30.0                          
+62                            36.0                          
+63                            36.0                          
+64                            36.0                          
+均值：32.3125
+
+第6次测试
+密钥改变位数                   密文改变位数                        
+1                             32.0                          
+2                             33.0                          
+3                             26.0                          
+4                             30.0                          
+5                             39.0                          
+6                             34.0                          
+7                             31.0                          
+8                             31.0                          
+9                             29.0                          
+10                            32.0                          
+11                            32.0                          
+12                            33.0                          
+13                            32.0                          
+14                            35.0                          
+15                            32.0                          
+16                            32.0                          
+17                            32.0                          
+18                            30.0                          
+19                            32.0                          
+20                            33.0                          
+21                            27.0                          
+22                            30.0                          
+23                            35.0                          
+24                            35.0                          
+25                            30.0                          
+26                            33.0                          
+27                            40.0                          
+28                            39.0                          
+29                            37.0                          
+30                            30.0                          
+31                            28.0                          
+32                            28.0                          
+33                            26.0                          
+34                            34.0                          
+35                            29.0                          
+36                            36.0                          
+37                            32.0                          
+38                            35.0                          
+39                            34.0                          
+40                            34.0                          
+41                            35.0                          
+42                            35.0                          
+43                            29.0                          
+44                            34.0                          
+45                            36.0                          
+46                            28.0                          
+47                            32.0                          
+48                            32.0                          
+49                            37.0                          
+50                            30.0                          
+51                            40.0                          
+52                            37.0                          
+53                            39.0                          
+54                            29.0                          
+55                            29.0                          
+56                            29.0                          
+57                            29.0                          
+58                            38.0                          
+59                            35.0                          
+60                            32.0                          
+61                            35.0                          
+62                            32.0                          
+63                            25.0                          
+64                            25.0                          
+均值：32.40625
+
+第7次测试
+密钥改变位数                   密文改变位数                        
+1                             28.0                          
+2                             37.0                          
+3                             37.0                          
+4                             34.0                          
+5                             32.0                          
+6                             26.0                          
+7                             24.0                          
+8                             24.0                          
+9                             31.0                          
+10                            36.0                          
+11                            37.0                          
+12                            33.0                          
+13                            31.0                          
+14                            38.0                          
+15                            24.0                          
+16                            24.0                          
+17                            33.0                          
+18                            32.0                          
+19                            36.0                          
+20                            35.0                          
+21                            31.0                          
+22                            26.0                          
+23                            31.0                          
+24                            31.0                          
+25                            36.0                          
+26                            36.0                          
+27                            30.0                          
+28                            25.0                          
+29                            34.0                          
+30                            33.0                          
+31                            33.0                          
+32                            33.0                          
+33                            31.0                          
+34                            32.0                          
+35                            28.0                          
+36                            30.0                          
+37                            32.0                          
+38                            24.0                          
+39                            31.0                          
+40                            31.0                          
+41                            28.0                          
+42                            32.0                          
+43                            39.0                          
+44                            36.0                          
+45                            27.0                          
+46                            26.0                          
+47                            38.0                          
+48                            38.0                          
+49                            30.0                          
+50                            36.0                          
+51                            23.0                          
+52                            30.0                          
+53                            32.0                          
+54                            29.0                          
+55                            32.0                          
+56                            32.0                          
+57                            31.0                          
+58                            36.0                          
+59                            28.0                          
+60                            29.0                          
+61                            32.0                          
+62                            33.0                          
+63                            31.0                          
+64                            31.0                          
+均值：31.390625
+
+第8次测试
+密钥改变位数                   密文改变位数                        
+1                             32.0                          
+2                             35.0                          
+3                             28.0                          
+4                             30.0                          
+5                             31.0                          
+6                             34.0                          
+7                             38.0                          
+8                             38.0                          
+9                             33.0                          
+10                            32.0                          
+11                            32.0                          
+12                            35.0                          
+13                            29.0                          
+14                            38.0                          
+15                            26.0                          
+16                            26.0                          
+17                            33.0                          
+18                            32.0                          
+19                            27.0                          
+20                            33.0                          
+21                            34.0                          
+22                            30.0                          
+23                            27.0                          
+24                            27.0                          
+25                            34.0                          
+26                            25.0                          
+27                            36.0                          
+28                            37.0                          
+29                            30.0                          
+30                            28.0                          
+31                            32.0                          
+32                            32.0                          
+33                            33.0                          
+34                            32.0                          
+35                            34.0                          
+36                            34.0                          
+37                            34.0                          
+38                            30.0                          
+39                            29.0                          
+40                            29.0                          
+41                            32.0                          
+42                            38.0                          
+43                            37.0                          
+44                            33.0                          
+45                            31.0                          
+46                            33.0                          
+47                            33.0                          
+48                            33.0                          
+49                            31.0                          
+50                            29.0                          
+51                            27.0                          
+52                            27.0                          
+53                            41.0                          
+54                            28.0                          
+55                            32.0                          
+56                            32.0                          
+57                            34.0                          
+58                            33.0                          
+59                            40.0                          
+60                            32.0                          
+61                            28.0                          
+62                            34.0                          
+63                            40.0                          
+64                            40.0                          
+均值：32.296875
+
+第9次测试
+密钥改变位数                   密文改变位数                        
+1                             30.0                          
+2                             41.0                          
+3                             27.0                          
+4                             30.0                          
+5                             28.0                          
+6                             35.0                          
+7                             36.0                          
+8                             36.0                          
+9                             29.0                          
+10                            30.0                          
+11                            27.0                          
+12                            34.0                          
+13                            42.0                          
+14                            32.0                          
+15                            29.0                          
+16                            29.0                          
+17                            33.0                          
+18                            30.0                          
+19                            32.0                          
+20                            35.0                          
+21                            36.0                          
+22                            37.0                          
+23                            30.0                          
+24                            30.0                          
+25                            29.0                          
+26                            34.0                          
+27                            28.0                          
+28                            35.0                          
+29                            36.0                          
+30                            28.0                          
+31                            27.0                          
+32                            27.0                          
+33                            36.0                          
+34                            30.0                          
+35                            27.0                          
+36                            39.0                          
+37                            29.0                          
+38                            32.0                          
+39                            29.0                          
+40                            29.0                          
+41                            30.0                          
+42                            28.0                          
+43                            28.0                          
+44                            36.0                          
+45                            26.0                          
+46                            32.0                          
+47                            30.0                          
+48                            30.0                          
+49                            36.0                          
+50                            36.0                          
+51                            27.0                          
+52                            31.0                          
+53                            33.0                          
+54                            34.0                          
+55                            32.0                          
+56                            32.0                          
+57                            35.0                          
+58                            28.0                          
+59                            30.0                          
+60                            29.0                          
+61                            28.0                          
+62                            37.0                          
+63                            35.0                          
+64                            35.0                          
+均值：31.734375
+
+第10次测试
+密钥改变位数                   密文改变位数                        
+1                             37.0                          
+2                             31.0                          
+3                             36.0                          
+4                             30.0                          
+5                             28.0                          
+6                             33.0                          
+7                             31.0                          
+8                             31.0                          
+9                             40.0                          
+10                            34.0                          
+11                            32.0                          
+12                            30.0                          
+13                            24.0                          
+14                            28.0                          
+15                            28.0                          
+16                            28.0                          
+17                            33.0                          
+18                            36.0                          
+19                            27.0                          
+20                            32.0                          
+21                            30.0                          
+22                            25.0                          
+23                            33.0                          
+24                            33.0                          
+25                            32.0                          
+26                            33.0                          
+27                            33.0                          
+28                            37.0                          
+29                            30.0                          
+30                            26.0                          
+31                            34.0                          
+32                            34.0                          
+33                            27.0                          
+34                            25.0                          
+35                            23.0                          
+36                            32.0                          
+37                            36.0                          
+38                            30.0                          
+39                            32.0                          
+40                            32.0                          
+41                            28.0                          
+42                            29.0                          
+43                            34.0                          
+44                            32.0                          
+45                            35.0                          
+46                            30.0                          
+47                            30.0                          
+48                            30.0                          
+49                            24.0                          
+50                            28.0                          
+51                            30.0                          
+52                            35.0                          
+53                            32.0                          
+54                            35.0                          
+55                            43.0                          
+56                            43.0                          
+57                            34.0                          
+58                            37.0                          
+59                            22.0                          
+60                            27.0                          
+61                            29.0                          
+62                            32.0                          
+63                            35.0                          
+64                            35.0                          
+均值：31.484375
+
+10次密钥改变， 密文位数改变均值
+密钥改变位数                   密文平均改变位数                      
+1                             29.7                          
+2                             34.6                          
+3                             30.9                          
+4                             31.0                          
+5                             32.4                          
+6                             32.0                          
+7                             32.4                          
+8                             32.4                          
+9                             31.2                          
+10                            32.1                          
+11                            31.1                          
+12                            33.1                          
+13                            31.0                          
+14                            35.3                          
+15                            30.0                          
+16                            30.0                          
+17                            33.3                          
+18                            31.5                          
+19                            31.1                          
+20                            35.3                          
+21                            31.6                          
+22                            30.8                          
+23                            30.8                          
+24                            30.8                          
+25                            31.7                          
+26                            33.4                          
+27                            32.7                          
+28                            34.5                          
+29                            33.2                          
+30                            30.1                          
+31                            31.4                          
+32                            31.4                          
+33                            31.1                          
+34                            32.3                          
+35                            30.1                          
+36                            33.9                          
+37                            32.7                          
+38                            31.0                          
+39                            31.7                          
+40                            31.7                          
+41                            32.0                          
+42                            33.0                          
+43                            32.2                          
+44                            34.1                          
+45                            31.4                          
+46                            31.0                          
+47                            33.0                          
+48                            33.0                          
+49                            32.3                          
+50                            32.1                          
+51                            30.1                          
+52                            33.0                          
+53                            32.8                          
+54                            32.9                          
+55                            33.5                          
+56                            33.5                          
+57                            31.5                          
+58                            32.9                          
+59                            30.9                          
+60                            30.4                          
+61                            29.4                          
+62                            32.2                          
+63                            33.7                          
+64                            33.7                          
+第1次测试
+明文改变位数                   密文改变位数                        
+1                             35.0                          
+2                             32.0                          
+3                             36.0                          
+4                             29.0                          
+5                             31.0                          
+6                             33.0                          
+7                             32.0                          
+8                             35.0                          
+9                             32.0                          
+10                            33.0                          
+11                            30.0                          
+12                            30.0                          
+13                            37.0                          
+14                            28.0                          
+15                            26.0                          
+16                            30.0                          
+17                            31.0                          
+18                            29.0                          
+19                            29.0                          
+20                            30.0                          
+21                            26.0                          
+22                            37.0                          
+23                            42.0                          
+24                            34.0                          
+25                            25.0                          
+26                            35.0                          
+27                            29.0                          
+28                            25.0                          
+29                            38.0                          
+30                            35.0                          
+31                            33.0                          
+32                            31.0                          
+33                            37.0                          
+34                            35.0                          
+35                            35.0                          
+36                            30.0                          
+37                            34.0                          
+38                            32.0                          
+39                            32.0                          
+40                            34.0                          
+41                            38.0                          
+42                            32.0                          
+43                            26.0                          
+44                            38.0                          
+45                            35.0                          
+46                            33.0                          
+47                            34.0                          
+48                            37.0                          
+49                            33.0                          
+50                            32.0                          
+51                            34.0                          
+52                            29.0                          
+53                            34.0                          
+54                            37.0                          
+55                            33.0                          
+56                            30.0                          
+57                            34.0                          
+58                            37.0                          
+59                            37.0                          
+60                            31.0                          
+61                            32.0                          
+62                            32.0                          
+63                            36.0                          
+64                            32.0                          
+均值：32.703125
+
+第2次测试
+明文改变位数                   密文改变位数                        
+1                             38.0                          
+2                             34.0                          
+3                             35.0                          
+4                             31.0                          
+5                             34.0                          
+6                             36.0                          
+7                             25.0                          
+8                             25.0                          
+9                             34.0                          
+10                            35.0                          
+11                            32.0                          
+12                            31.0                          
+13                            33.0                          
+14                            31.0                          
+15                            32.0                          
+16                            28.0                          
+17                            37.0                          
+18                            28.0                          
+19                            32.0                          
+20                            29.0                          
+21                            35.0                          
+22                            35.0                          
+23                            22.0                          
+24                            35.0                          
+25                            33.0                          
+26                            32.0                          
+27                            28.0                          
+28                            34.0                          
+29                            30.0                          
+30                            29.0                          
+31                            32.0                          
+32                            27.0                          
+33                            36.0                          
+34                            33.0                          
+35                            32.0                          
+36                            28.0                          
+37                            37.0                          
+38                            30.0                          
+39                            33.0                          
+40                            32.0                          
+41                            28.0                          
+42                            23.0                          
+43                            34.0                          
+44                            30.0                          
+45                            36.0                          
+46                            27.0                          
+47                            42.0                          
+48                            32.0                          
+49                            37.0                          
+50                            31.0                          
+51                            29.0                          
+52                            30.0                          
+53                            32.0                          
+54                            30.0                          
+55                            35.0                          
+56                            29.0                          
+57                            30.0                          
+58                            39.0                          
+59                            29.0                          
+60                            35.0                          
+61                            31.0                          
+62                            28.0                          
+63                            26.0                          
+64                            36.0                          
+均值：31.75
+
+第3次测试
+明文改变位数                   密文改变位数                        
+1                             42.0                          
+2                             32.0                          
+3                             37.0                          
+4                             31.0                          
+5                             34.0                          
+6                             31.0                          
+7                             33.0                          
+8                             35.0                          
+9                             35.0                          
+10                            34.0                          
+11                            35.0                          
+12                            28.0                          
+13                            36.0                          
+14                            32.0                          
+15                            30.0                          
+16                            28.0                          
+17                            33.0                          
+18                            31.0                          
+19                            37.0                          
+20                            34.0                          
+21                            34.0                          
+22                            34.0                          
+23                            33.0                          
+24                            28.0                          
+25                            37.0                          
+26                            35.0                          
+27                            29.0                          
+28                            32.0                          
+29                            29.0                          
+30                            34.0                          
+31                            31.0                          
+32                            31.0                          
+33                            40.0                          
+34                            28.0                          
+35                            30.0                          
+36                            31.0                          
+37                            31.0                          
+38                            28.0                          
+39                            33.0                          
+40                            30.0                          
+41                            33.0                          
+42                            33.0                          
+43                            33.0                          
+44                            36.0                          
+45                            29.0                          
+46                            30.0                          
+47                            32.0                          
+48                            32.0                          
+49                            35.0                          
+50                            32.0                          
+51                            33.0                          
+52                            32.0                          
+53                            27.0                          
+54                            31.0                          
+55                            40.0                          
+56                            35.0                          
+57                            34.0                          
+58                            31.0                          
+59                            37.0                          
+60                            34.0                          
+61                            35.0                          
+62                            31.0                          
+63                            31.0                          
+64                            35.0                          
+均值：32.765625
+
+第4次测试
+明文改变位数                   密文改变位数                        
+1                             26.0                          
+2                             36.0                          
+3                             36.0                          
+4                             35.0                          
+5                             36.0                          
+6                             31.0                          
+7                             31.0                          
+8                             23.0                          
+9                             31.0                          
+10                            24.0                          
+11                            40.0                          
+12                            28.0                          
+13                            34.0                          
+14                            34.0                          
+15                            25.0                          
+16                            32.0                          
+17                            34.0                          
+18                            38.0                          
+19                            30.0                          
+20                            33.0                          
+21                            30.0                          
+22                            36.0                          
+23                            31.0                          
+24                            24.0                          
+25                            34.0                          
+26                            38.0                          
+27                            34.0                          
+28                            36.0                          
+29                            31.0                          
+30                            28.0                          
+31                            27.0                          
+32                            32.0                          
+33                            32.0                          
+34                            34.0                          
+35                            34.0                          
+36                            34.0                          
+37                            36.0                          
+38                            35.0                          
+39                            30.0                          
+40                            36.0                          
+41                            32.0                          
+42                            36.0                          
+43                            31.0                          
+44                            34.0                          
+45                            30.0                          
+46                            31.0                          
+47                            34.0                          
+48                            26.0                          
+49                            35.0                          
+50                            33.0                          
+51                            36.0                          
+52                            32.0                          
+53                            23.0                          
+54                            29.0                          
+55                            43.0                          
+56                            31.0                          
+57                            30.0                          
+58                            33.0                          
+59                            32.0                          
+60                            35.0                          
+61                            36.0                          
+62                            28.0                          
+63                            35.0                          
+64                            31.0                          
+均值：32.265625
+
+第5次测试
+明文改变位数                   密文改变位数                        
+1                             35.0                          
+2                             34.0                          
+3                             34.0                          
+4                             29.0                          
+5                             26.0                          
+6                             41.0                          
+7                             26.0                          
+8                             36.0                          
+9                             26.0                          
+10                            28.0                          
+11                            33.0                          
+12                            30.0                          
+13                            38.0                          
+14                            36.0                          
+15                            32.0                          
+16                            31.0                          
+17                            31.0                          
+18                            32.0                          
+19                            33.0                          
+20                            23.0                          
+21                            26.0                          
+22                            39.0                          
+23                            29.0                          
+24                            32.0                          
+25                            35.0                          
+26                            35.0                          
+27                            32.0                          
+28                            42.0                          
+29                            28.0                          
+30                            31.0                          
+31                            32.0                          
+32                            34.0                          
+33                            35.0                          
+34                            29.0                          
+35                            38.0                          
+36                            35.0                          
+37                            27.0                          
+38                            35.0                          
+39                            25.0                          
+40                            34.0                          
+41                            35.0                          
+42                            30.0                          
+43                            28.0                          
+44                            32.0                          
+45                            32.0                          
+46                            32.0                          
+47                            38.0                          
+48                            23.0                          
+49                            37.0                          
+50                            31.0                          
+51                            36.0                          
+52                            25.0                          
+53                            32.0                          
+54                            35.0                          
+55                            34.0                          
+56                            25.0                          
+57                            31.0                          
+58                            33.0                          
+59                            30.0                          
+60                            27.0                          
+61                            38.0                          
+62                            29.0                          
+63                            35.0                          
+64                            34.0                          
+均值：32.015625
+
+第6次测试
+明文改变位数                   密文改变位数                        
+1                             36.0                          
+2                             36.0                          
+3                             36.0                          
+4                             31.0                          
+5                             25.0                          
+6                             35.0                          
+7                             28.0                          
+8                             22.0                          
+9                             23.0                          
+10                            38.0                          
+11                            37.0                          
+12                            35.0                          
+13                            35.0                          
+14                            36.0                          
+15                            27.0                          
+16                            32.0                          
+17                            34.0                          
+18                            34.0                          
+19                            29.0                          
+20                            36.0                          
+21                            26.0                          
+22                            32.0                          
+23                            34.0                          
+24                            25.0                          
+25                            26.0                          
+26                            27.0                          
+27                            27.0                          
+28                            26.0                          
+29                            33.0                          
+30                            28.0                          
+31                            35.0                          
+32                            40.0                          
+33                            34.0                          
+34                            29.0                          
+35                            30.0                          
+36                            30.0                          
+37                            32.0                          
+38                            36.0                          
+39                            36.0                          
+40                            30.0                          
+41                            22.0                          
+42                            30.0                          
+43                            26.0                          
+44                            33.0                          
+45                            29.0                          
+46                            27.0                          
+47                            39.0                          
+48                            30.0                          
+49                            33.0                          
+50                            37.0                          
+51                            23.0                          
+52                            33.0                          
+53                            27.0                          
+54                            34.0                          
+55                            29.0                          
+56                            35.0                          
+57                            35.0                          
+58                            35.0                          
+59                            31.0                          
+60                            34.0                          
+61                            29.0                          
+62                            25.0                          
+63                            37.0                          
+64                            34.0                          
+均值：31.375
+
+第7次测试
+明文改变位数                   密文改变位数                        
+1                             30.0                          
+2                             30.0                          
+3                             27.0                          
+4                             30.0                          
+5                             28.0                          
+6                             31.0                          
+7                             33.0                          
+8                             34.0                          
+9                             31.0                          
+10                            33.0                          
+11                            41.0                          
+12                            29.0                          
+13                            35.0                          
+14                            33.0                          
+15                            39.0                          
+16                            33.0                          
+17                            36.0                          
+18                            30.0                          
+19                            24.0                          
+20                            33.0                          
+21                            41.0                          
+22                            30.0                          
+23                            30.0                          
+24                            26.0                          
+25                            37.0                          
+26                            36.0                          
+27                            26.0                          
+28                            25.0                          
+29                            27.0                          
+30                            36.0                          
+31                            31.0                          
+32                            30.0                          
+33                            36.0                          
+34                            31.0                          
+35                            35.0                          
+36                            35.0                          
+37                            41.0                          
+38                            33.0                          
+39                            35.0                          
+40                            24.0                          
+41                            32.0                          
+42                            29.0                          
+43                            34.0                          
+44                            28.0                          
+45                            36.0                          
+46                            39.0                          
+47                            36.0                          
+48                            34.0                          
+49                            36.0                          
+50                            35.0                          
+51                            34.0                          
+52                            27.0                          
+53                            30.0                          
+54                            28.0                          
+55                            33.0                          
+56                            35.0                          
+57                            22.0                          
+58                            28.0                          
+59                            38.0                          
+60                            27.0                          
+61                            35.0                          
+62                            34.0                          
+63                            31.0                          
+64                            31.0                          
+均值：32.140625
+
+第8次测试
+明文改变位数                   密文改变位数                        
+1                             29.0                          
+2                             29.0                          
+3                             34.0                          
+4                             32.0                          
+5                             30.0                          
+6                             34.0                          
+7                             30.0                          
+8                             37.0                          
+9                             36.0                          
+10                            33.0                          
+11                            28.0                          
+12                            25.0                          
+13                            35.0                          
+14                            31.0                          
+15                            31.0                          
+16                            32.0                          
+17                            29.0                          
+18                            34.0                          
+19                            35.0                          
+20                            43.0                          
+21                            30.0                          
+22                            31.0                          
+23                            31.0                          
+24                            31.0                          
+25                            31.0                          
+26                            30.0                          
+27                            25.0                          
+28                            29.0                          
+29                            29.0                          
+30                            38.0                          
+31                            34.0                          
+32                            40.0                          
+33                            34.0                          
+34                            39.0                          
+35                            32.0                          
+36                            35.0                          
+37                            34.0                          
+38                            33.0                          
+39                            32.0                          
+40                            27.0                          
+41                            36.0                          
+42                            35.0                          
+43                            38.0                          
+44                            35.0                          
+45                            36.0                          
+46                            25.0                          
+47                            24.0                          
+48                            28.0                          
+49                            33.0                          
+50                            27.0                          
+51                            34.0                          
+52                            40.0                          
+53                            29.0                          
+54                            34.0                          
+55                            35.0                          
+56                            29.0                          
+57                            33.0                          
+58                            28.0                          
+59                            28.0                          
+60                            28.0                          
+61                            32.0                          
+62                            29.0                          
+63                            35.0                          
+64                            35.0                          
+均值：32.15625
+
+第9次测试
+明文改变位数                   密文改变位数                        
+1                             37.0                          
+2                             31.0                          
+3                             37.0                          
+4                             25.0                          
+5                             28.0                          
+6                             28.0                          
+7                             34.0                          
+8                             31.0                          
+9                             25.0                          
+10                            31.0                          
+11                            31.0                          
+12                            30.0                          
+13                            35.0                          
+14                            31.0                          
+15                            37.0                          
+16                            37.0                          
+17                            37.0                          
+18                            30.0                          
+19                            35.0                          
+20                            32.0                          
+21                            33.0                          
+22                            31.0                          
+23                            31.0                          
+24                            26.0                          
+25                            37.0                          
+26                            31.0                          
+27                            28.0                          
+28                            29.0                          
+29                            25.0                          
+30                            31.0                          
+31                            36.0                          
+32                            33.0                          
+33                            33.0                          
+34                            29.0                          
+35                            32.0                          
+36                            31.0                          
+37                            35.0                          
+38                            34.0                          
+39                            31.0                          
+40                            24.0                          
+41                            28.0                          
+42                            30.0                          
+43                            32.0                          
+44                            34.0                          
+45                            33.0                          
+46                            30.0                          
+47                            30.0                          
+48                            27.0                          
+49                            39.0                          
+50                            33.0                          
+51                            30.0                          
+52                            30.0                          
+53                            36.0                          
+54                            31.0                          
+55                            28.0                          
+56                            32.0                          
+57                            35.0                          
+58                            36.0                          
+59                            35.0                          
+60                            30.0                          
+61                            29.0                          
+62                            32.0                          
+63                            25.0                          
+64                            30.0                          
+均值：31.515625
+
+第10次测试
+明文改变位数                   密文改变位数                        
+1                             31.0                          
+2                             32.0                          
+3                             35.0                          
+4                             27.0                          
+5                             32.0                          
+6                             30.0                          
+7                             34.0                          
+8                             31.0                          
+9                             33.0                          
+10                            42.0                          
+11                            35.0                          
+12                            33.0                          
+13                            40.0                          
+14                            32.0                          
+15                            43.0                          
+16                            27.0                          
+17                            37.0                          
+18                            35.0                          
+19                            33.0                          
+20                            27.0                          
+21                            34.0                          
+22                            35.0                          
+23                            32.0                          
+24                            32.0                          
+25                            36.0                          
+26                            39.0                          
+27                            31.0                          
+28                            33.0                          
+29                            36.0                          
+30                            35.0                          
+31                            41.0                          
+32                            29.0                          
+33                            31.0                          
+34                            32.0                          
+35                            33.0                          
+36                            27.0                          
+37                            26.0                          
+38                            30.0                          
+39                            34.0                          
+40                            30.0                          
+41                            28.0                          
+42                            40.0                          
+43                            25.0                          
+44                            28.0                          
+45                            36.0                          
+46                            31.0                          
+47                            23.0                          
+48                            29.0                          
+49                            32.0                          
+50                            32.0                          
+51                            27.0                          
+52                            45.0                          
+53                            34.0                          
+54                            27.0                          
+55                            33.0                          
+56                            30.0                          
+57                            33.0                          
+58                            35.0                          
+59                            35.0                          
+60                            31.0                          
+61                            34.0                          
+62                            30.0                          
+63                            37.0                          
+64                            26.0                          
+均值：32.59375
+
+统计10次明文改变， 密文位数改变均值
+明文改变位数                   密文平均改变位数                      
+1                             33.9                          
+2                             32.6                          
+3                             34.7                          
+4                             30.0                          
+5                             30.4                          
+6                             33.0                          
+7                             30.6                          
+8                             30.9                          
+9                             30.6                          
+10                            33.1                          
+11                            34.2                          
+12                            29.9                          
+13                            35.8                          
+14                            32.4                          
+15                            32.2                          
+16                            31.0                          
+17                            33.9                          
+18                            32.1                          
+19                            31.7                          
+20                            32.0                          
+21                            31.5                          
+22                            34.0                          
+23                            31.5                          
+24                            29.3                          
+25                            33.1                          
+26                            33.8                          
+27                            28.9                          
+28                            31.1                          
+29                            30.6                          
+30                            32.5                          
+31                            33.2                          
+32                            32.7                          
+33                            34.8                          
+34                            31.9                          
+35                            33.1                          
+36                            31.6                          
+37                            33.3                          
+38                            32.6                          
+39                            32.1                          
+40                            30.1                          
+41                            31.2                          
+42                            31.8                          
+43                            30.7                          
+44                            32.8                          
+45                            33.2                          
+46                            30.5                          
+47                            33.2                          
+48                            29.8                          
+49                            35.0                          
+50                            32.3                          
+51                            31.6                          
+52                            32.3                          
+53                            30.4                          
+54                            31.6                          
+55                            34.3                          
+56                            31.1                          
+57                            31.7                          
+58                            33.5                          
+59                            33.2                          
+60                            31.2                          
+61                            33.1                          
+62                            29.8                          
+63                            32.8                          
+64                            32.4                          
+]]></system-out>
+  </testcase>
+</testsuite>

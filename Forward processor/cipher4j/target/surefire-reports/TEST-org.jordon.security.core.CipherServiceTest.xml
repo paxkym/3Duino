@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.jordon.security.core.CipherServiceTest" time="0.001" tests="3" errors="1" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/test-classes:/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/classes:/Users/paxonkymissis/.m2/repository/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar:/Users/paxonkymissis/.m2/repository/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar:/Users/paxonkymissis/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/paxonkymissis/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/surefire/surefirebooter-20261226182536361_3.jar /Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/surefire 2026-12-26T18-25-36_131-jvmRun1 surefire-20261226182536361_1tmp surefire_0-20261226182536361_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/test-classes:/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/classes:/Users/paxonkymissis/.m2/repository/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar:/Users/paxonkymissis/.m2/repository/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar:/Users/paxonkymissis/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/paxonkymissis/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/paxonkymissis"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j"/>
+    <property name="java.vm.compressedOopsMode" value="Non-zero disjoint base"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j/target/surefire/surefirebooter-20261226182536361_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="25.0.5.1+2-LTS"/>
+    <property name="user.name" value="paxonkymissis"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="27.3.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.5.1+2"/>
+    <property name="localRepository" value="/Users/paxonkymissis/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/p1/q693qpbn6bx_khygwjr8xjyc0000gn/T/"/>
+    <property name="java.version" value="25.0.5.1"/>
+    <property name="user.dir" value="/Users/paxonkymissis/Developer/3DS_Communicator/Forward processor/cipher4j"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/paxonkymissis/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.5.1+2-LTS"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="testAES" classname="org.jordon.security.core.CipherServiceTest" time="0.0">
+    <system-out><![CDATA[#####################  encryption  #####################
+plaintext text                passwordTextCase                                                      
+key text                      simpleKeyCase123                                                      
+initial plaintext state       70617373776f72645465787443617365                                      
+initial key state             73696d706c654b657943617365313233                                      
+
+RoundKeys
+[RoundKey 1]                  73696d706c654b657943617365313233                                      
+[RoundKey 2]                  b54aae3dd92fe558a06c842bc55db618                                      
+[RoundKey 3]                  fb04039b222be6c3824762e8471ad4f0                                      
+[RoundKey 4]                  5d4c8f3b7f6769f8fd200b10ba3adfe0                                      
+[RoundKey 5]                  d5d26ecfaab5073757950c27edafd3c7                                      
+[RoundKey 6]                  bcb4a89a1601afad4194a38aac3b704d                                      
+[RoundKey 7]                  7ee54b0b68e4e4a62970472c854b3761                                      
+[RoundKey 8]                  8d7fa49ce59b403acceb071649a03077                                      
+[RoundKey 9]                  ed7b51a708e0119dc40b168b8dab26fc                                      
+[RoundKey 10]                 948ce1fa9c6cf0675867e6ecd5ccc010                                      
+[RoundKey 11]                 e9362bf9755adb9e2d3d3d72f8f1fd62                                      
+
+N = 1
+SubBytes                      7b30727baf67127cd8f7d4c5f75383b1                                      
+ShiftRows                     7b67d4b1aff7837bd853727cf73012c5                                      
+MixColumns                    3a636747bfbfc8685094ebaa7264b7b1                                      
+RoundKey                      b54aae3dd92fe558a06c842bc55db618                                      
+AddRoundKeys                  8f29c97a66902d30f0f86f81b73901a9                                      
+
+N = 2
+SubBytes                      73a5ddda3360d8048c41a80ca9127cd3                                      
+ShiftRows                     7360a8d333417cda8c12dd04a9a5d80c                                      
+MixColumns                    3d8336e003efffc7ecd033486987b385                                      
+RoundKey                      fb04039b222be6c3824762e8471ad4f0                                      
+AddRoundKeys                  c687357b21c419046e9751a02e9d6775                                      
+
+N = 3
+SubBytes                      b4179621fd1cd4f29f88d1e0315e859d                                      
+ShiftRows                     b41cd19dfd8885219f5e96f23117d4e0                                      
+MixColumns                    1b79ad2bc6430753a370fb8d6f98ae4b                                      
+RoundKey                      5d4c8f3b7f6769f8fd200b10ba3adfe0                                      
+AddRoundKeys                  46352210b9246eab5e50f09dd5a271ab                                      
+
+N = 4
+SubBytes                      5a9693ca56369f6258538c5e033aa362                                      
+ShiftRows                     5a368c625653a3ca583a936203969f5e                                      
+MixColumns                    00dbc99030c41d850fe0f98566d052b0                                      
+RoundKey                      d5d26ecfaab5073757950c27edafd3c7                                      
+AddRoundKeys                  d509a75f9a711ab25875f5a28b7f8177                                      
+
+N = 5
+SubBytes                      03015ccfb8a3a2376a9de63a3dd20cf5                                      
+ShiftRows                     03a3e6f5b89d0ccf6ad25c373d01a23a                                      
+MixColumns                    eb9a73b1144277c7d206595ee1f82d90                                      
+RoundKey                      bcb4a89a1601afad4194a38aac3b704d                                      
+AddRoundKeys                  572edb2b0243d86a9392fad44dc35ddd                                      
+
+N = 6
+SubBytes                      5b31b9f1771a6102dc4f2d48e32e4cc1                                      
+ShiftRows                     5b1a2dc1774f4cf1dc2eb902e3316148                                      
+MixColumns                    74d9434382cca8636a529deca76ac8fe                                      
+RoundKey                      7ee54b0b68e4e4a62970472c854b3761                                      
+AddRoundKeys                  0a3c0848ea284cc54322dac02221ff9f                                      
+
+N = 7
+SubBytes                      67eb3052873429a61a9357ba93fd16db                                      
+ShiftRows                     673457db879316521afd30a693eb29ba                                      
+MixColumns                    1e2d8b67ffd2ceb3be0d76b4889fff03                                      
+RoundKey                      8d7fa49ce59b403acceb071649a03077                                      
+AddRoundKeys                  93522ffb1a498e8972e671a2c13fcf74                                      
+
+N = 8
+SubBytes                      dc00150fa23b19a7408ea33a78758a92                                      
+ShiftRows                     dc3ba392a28e8a0f407515a77800193a                                      
+MixColumns                    dfc617d8532f32e7ad32edf5d36904e5                                      
+RoundKey                      ed7b51a708e0119dc40b168b8dab26fc                                      
+AddRoundKeys                  32bd467f5bcf237a6939fb7e5ec22219                                      
+
+N = 9
+SubBytes                      237a5ad2398a26daf9120ff3582593d4                                      
+ShiftRows                     238a0fd4391293d2f9255ada587a26f3                                      
+MixColumns                    18e9d05305617b7506871dc0eb356049                                      
+RoundKey                      948ce1fa9c6cf0675867e6ecd5ccc010                                      
+AddRoundKeys                  8c6531a9990d8b125ee0fb2c3ef9a059                                      
+
+N = 10
+SubBytes                      644dc7d3eed73dc958e10f71b299e0cb                                      
+ShiftRows                     64d70fcbeee1e0d35899c7c9b24d3d71                                      
+RoundKey                      e9362bf9755adb9e2d3d3d72f8f1fd62                                      
+AddRoundKeys                  8de124329bbb3b4d75a4fabb4abcc013                                      
+encrypted text                jeEkMpu7O011pPq7SrzAEw==                                              
+
+
+#####################  decryption  #####################
+encrypted text                jeEkMpu7O011pPq7SrzAEw==                                              
+key text                      simpleKeyCase123                                                      
+initial encrypted state       8de124329bbb3b4d75a4fabb4abcc013                                      
+initial key state             73696d706c654b657943617365313233                                      
+
+RoundKeys
+[RoundKey 1]                  73696d706c654b657943617365313233                                      
+[RoundKey 2]                  b54aae3dd92fe558a06c842bc55db618                                      
+[RoundKey 3]                  fb04039b222be6c3824762e8471ad4f0                                      
+[RoundKey 4]                  5d4c8f3b7f6769f8fd200b10ba3adfe0                                      
+[RoundKey 5]                  d5d26ecfaab5073757950c27edafd3c7                                      
+[RoundKey 6]                  bcb4a89a1601afad4194a38aac3b704d                                      
+[RoundKey 7]                  7ee54b0b68e4e4a62970472c854b3761                                      
+[RoundKey 8]                  8d7fa49ce59b403acceb071649a03077                                      
+[RoundKey 9]                  ed7b51a708e0119dc40b168b8dab26fc                                      
+[RoundKey 10]                 948ce1fa9c6cf0675867e6ecd5ccc010                                      
+[RoundKey 11]                 e9362bf9755adb9e2d3d3d72f8f1fd62                                      
+
+inverse roundKeys
+[RoundKey 1]                  e9362bf9755adb9e2d3d3d72f8f1fd62                                      
+[RoundKey 2]                  708e03febe111cd46ee2ba036852f407                                      
+[RoundKey 3]                  513f2d23ce9f1f2ad0f3a6d706b04e04                                      
+[RoundKey 4]                  16b3b0df9fa032091e6cb9fdd643e8d3                                      
+[RoundKey 5]                  de6e462d891382d681cc8bf4c82f512e                                      
+[RoundKey 6]                  0dc56d9f577dc4fb08df092249e3dada                                      
+[RoundKey 7]                  e0240c6e5ab8a9645fa2cdd9413cd3f8                                      
+[RoundKey 8]                  e0ec63caba9ca50a051a64bd1e9e1e21                                      
+[RoundKey 9]                  a13297635a70c6c0bf86c1b71b847a9c                                      
+[RoundKey 10]                 1d7fded0fb4251a3e5f60777a402bb2b                                      
+[RoundKey 11]                 73696d706c654b657943617365313233                                      
+
+N = 1
+SubBytes                      8c0dfb5999e0a0a95ef931123e658b2c                                      
+ShiftRows                     8c6531a9990d8b125ee0fb2c3ef9a059                                      
+MixColumns                    53040c2a87038f0697c7e0d93028d2f4                                      
+RoundKey                      708e03febe111cd46ee2ba036852f407                                      
+AddRoundKeys                  238a0fd4391293d2f9255ada587a26f3                                      
+
+N = 2
+SubBytes                      32cffb195b39227f69c2467a5ebd237e                                      
+ShiftRows                     32bd467f5bcf237a6939fb7e5ec22219                                      
+MixColumns                    8d048eb16c1195259086b3707eb0573e                                      
+RoundKey                      513f2d23ce9f1f2ad0f3a6d706b04e04                                      
+AddRoundKeys                  dc3ba392a28e8a0f407515a77800193a                                      
+
+N = 3
+SubBytes                      934971741ae6cffb723f2f89c1528ea2                                      
+ShiftRows                     93522ffb1a498e8972e671a2c13fcf74                                      
+MixColumns                    7187e7041833245b0491895b45a8c169                                      
+RoundKey                      16b3b0df9fa032091e6cb9fdd643e8d3                                      
+AddRoundKeys                  673457db879316521afd30a693eb29ba                                      
+
+N = 4
+SubBytes                      0a28da9fea22ff48432108c5223c4cc0                                      
+ShiftRows                     0a3c0848ea284cc54322dac02221ff9f                                      
+MixColumns                    85746becfe5cce275de232f62b1e3066                                      
+RoundKey                      de6e462d891382d681cc8bf4c82f512e                                      
+AddRoundKeys                  5b1a2dc1774f4cf1dc2eb902e3316148                                      
+
+N = 5
+SubBytes                      5743fadd02925d2b93c3db6a4d2ed8d4                                      
+ShiftRows                     572edb2b0243d86a9392fad44dc35ddd                                      
+MixColumns                    0e668b6aefe0c834620d551574e278e0                                      
+RoundKey                      0dc56d9f577dc4fb08df092249e3dada                                      
+AddRoundKeys                  03a3e6f5b89d0ccf6ad25c373d01a23a                                      
+
+N = 6
+SubBytes                      d571f5779a75815f587fa7b28b091aa2                                      
+ShiftRows                     d509a75f9a711ab25875f5a28b7f8177                                      
+MixColumns                    ba12800c0ceb0aae07985ebb42aa4ca6                                      
+RoundKey                      e0240c6e5ab8a9645fa2cdd9413cd3f8                                      
+AddRoundKeys                  5a368c625653a3ca583a936203969f5e                                      
+
+N = 7
+SubBytes                      4624f0abb95071105ea222abd5356e9d                                      
+ShiftRows                     46352210b9246eab5e50f09dd5a271ab                                      
+MixColumns                    54f0b2574714202b9a44f24f2f89cac1                                      
+RoundKey                      e0ec63caba9ca50a051a64bd1e9e1e21                                      
+AddRoundKeys                  b41cd19dfd8885219f5e96f23117d4e0                                      
+
+N = 8
+SubBytes                      c6c451752197677b6e9d35042e8719a0                                      
+ShiftRows                     c687357b21c419046e9751a02e9d6775                                      
+MixColumns                    d2523fb06931ba1a33941cb3b221a290                                      
+RoundKey                      a13297635a70c6c0bf86c1b71b847a9c                                      
+AddRoundKeys                  7360a8d333417cda8c12dd04a9a5d80c                                      
+
+N = 9
+SubBytes                      8f906fa966f8017af039c930b7292d81                                      
+ShiftRows                     8f29c97a66902d30f0f86f81b73901a9                                      
+MixColumns                    66180a6154b5d2d83da5750b5332a9ee                                      
+RoundKey                      1d7fded0fb4251a3e5f60777a402bb2b                                      
+AddRoundKeys                  7b67d4b1aff7837bd853727cf73012c5                                      
+
+N = 10
+SubBytes                      030a19561b2641032d501e0126083907                                      
+ShiftRows                     03081e031b0a39012d26190726504156                                      
+RoundKey                      73696d706c654b657943617365313233                                      
+AddRoundKeys                  70617373776f72645465787443617365                                      
+plaintext                     passwordTextCase                                                      
+]]></system-out>
+  </testcase>
+  <testcase name="testDESService" classname="org.jordon.security.core.CipherServiceTest" time="0.0">
+    <error message="Cannot invoke &quot;String.hashCode()&quot; because &quot;&lt;local6&gt;&quot; is null" type="java.lang.NullPointerException"><![CDATA[java.lang.NullPointerException: Cannot invoke "String.hashCode()" because "<local6>" is null
+	at org.jordon.security.core.crypto.symmetry.DESCipherService.encrypt(DESCipherService.java:121)
+	at org.jordon.security.core.crypto.symmetry.DESCipherService.encrypt(DESCipherService.java:94)
+	at org.jordon.security.core.CipherServiceTest.testDESService(CipherServiceTest.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></error>
+    <system-out><![CDATA[填充前的比特串： 0011000000110001001100100011001100110100001101010011011000110111
+填充后的比特串： 00110000001100010011001000110011001101000011010100110110001101111100101111000010100110100001101110000111000100001001111100111000
+]]></system-out>
+  </testcase>
+  <testcase name="t" classname="org.jordon.security.core.CipherServiceTest" time="0.0">
+    <system-out><![CDATA[Roots  x : -179 y :1092
+]]></system-out>
+  </testcase>
+</testsuite>
